@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+}
+nav{
+    position: relative;
+    margin-top: 50px;
+}
+nav h1{
+font-weight: 700;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: -2%;
+text-align: center;
+color: #23262F;
+}
+nav p{
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+color: #353945;
+}
+.btn{
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+vertical-align: middle;
+color:white;
+border: none;
+border-radius: 100px;
+padding: 6px 12px;
+background-color: #23262F;
+}
+.btn1{
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+vertical-align: middle;
+padding: 6px 12px;
+border: none;
+}
+.btn2{
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+vertical-align: middle;
+padding: 6px 12px;
+border: none;
+}
+.bt{
+    position: relative;
+   margin-left: 600px;
+}
+.q button{
+    font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+vertical-align: middle;
+padding: 3px 8px;
+border-radius: 4px;
+border: none;
+color: white;
+background-color: #EF466F;
+position: relative;
+margin-top: 60px;
+margin-left: -350px;
+}
+.q p{
+font-weight: 600;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+color: #23262F;
+position: relative;
+margin-left: 5px;
+}
+.q h1{
+font-weight: 500;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #777E90;
+position: relative;
+margin-left: 40px;
+margin-top: -30px;
+}
+.q{
+    position: relative;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.btn3{
+    font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+vertical-align: middle;
+padding: 3px 8px;
+border-radius: 4px;
+border: none;
+color: white;
+background-color: #45B26B;
+position: relative;
+margin-top: 60px;
+margin-left: -350px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.w button{
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0%;
+color: #23262F;
+border: none;
+border-radius: 100px;
+}
+@media(max-width:1031px){
+    nav{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .cards{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .bt{
+        text-align: center;
+    }
+}
